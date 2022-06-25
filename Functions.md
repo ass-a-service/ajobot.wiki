@@ -15,4 +15,6 @@ Create a shot ID to share with other players
 Players use the shot ID up to 6 times. 1 player will randomly die
 
 ## Discombobulate
+/discombobulate  
+Discombobulate your enemies and take a % of their ajos
 
