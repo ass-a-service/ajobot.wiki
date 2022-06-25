@@ -1,7 +1,8 @@
 
+## What are items?
+Some items can be farmed, others are crafted
 
-
-
+## Available Items
 |Item | Description | Stacked? | Traded? | Chance to be obtained | Crafted? | #of ajos to craft| Emoji |
 |-----|-------------|----------|---------|-----------------------|----------|------------------|-------|
 |Cross|Decrements your vampire level by 1 | Up to 10| Yes | 0.05%| No| N/A| ✝️ |
