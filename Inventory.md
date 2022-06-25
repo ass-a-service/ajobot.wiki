@@ -1,5 +1,5 @@
 ## The basics
-Your inventory stores your crafted and farmed item
+Your inventory stores your crafted and farmed items
 
 ## Commands
 /inventory  
