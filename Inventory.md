@@ -5,5 +5,5 @@ Your inventory stores your crafted and farmed items
 /inventory  
 Your inventory is only visible to you  
 
-/ajo inventory  
+ajo inventory  
 Your inventory is visible to all players
