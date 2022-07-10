@@ -7,7 +7,7 @@ Some items can be farmed, others are crafted.
 | Sauropod       | 1     | Yes      | 0.001%      | No        | :sauropod: |
 | Stake          | 5     | Yes      | 0.006%      | No        | :chopsticks: |
 | Cross          | 10    | Yes      | 0.5%        | Yes       | ✝️ |
-| Ajo bomb       | 1     | Yes      | 0.2%        | No        | 💣 |
+| Ajo bomb       | 1     | Yes      | 0.2%        | No        | :bomb: |
 | Herbs          | 20    | Yes      | 1%          | No        | :herb: |
 | Ajo necklace   | 1     | Yes      | N/A         | Yes       | :reminder_ribbon: |
 | Ajo shoes      | 1     | Yes      | 0.25%       | No        | :athletic_shoe: |
