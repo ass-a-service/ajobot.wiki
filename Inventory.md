@@ -2,8 +2,8 @@
 Your inventory stores your crafted and farmed items
 
 ## Commands
-/inventory  
-Your inventory is only visible to you  
+`/inventory`
+View your inventory.
 
-ajo inventory  
-Your inventory is visible to all players
+`/see_inventory`
+View the inventory of another player.
