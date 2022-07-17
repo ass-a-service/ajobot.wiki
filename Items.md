@@ -15,6 +15,8 @@ Some items can be farmed, others are crafted.
 | Bone           | 206   | Yes      | 0.5%        | No        | :bone: |
 | Tooth          | 32    | Yes      | 0.4%        | No        | :tooth: |
 | Cursed wand    | 1     | No       | N/A         | Yes       | :magic_wand: |
+| Satellite      | 4     | Yes      | N/A         | Yes       | :satellite: |
+| Gear           | 20    | Yes      | 0.6%        | Yes       | :gear: |
 
 ### Sauropod
 What else?
@@ -26,6 +28,11 @@ What else?
 `/use :cross:`: decreases your vampire level.
 
 You can craft this item using 50 :garlic:.
+
+### Satellite
+`/use :satellite:`: use the bomb radar.
+
+You can craft this item using 6 :gear:
 
 ### Bomb
 `/set_bomb {time}`: sets up to explode in `{time}` seconds. Beware of the fire.
