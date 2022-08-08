@@ -27,7 +27,7 @@ What else?
 ### Cross
 `/use :cross:`: decreases your vampire level.
 
-You can craft this item using 50 :garlic:.
+You can craft this item using 4 :herb:
 
 ### Satellite
 `/use :satellite:`: use the bomb radar.
@@ -40,7 +40,7 @@ You can craft this item using 6 :gear:
 ### Necklace
 Protects you against the vampires.
 
-You can craft this item using 4 :herb:.
+You can craft this item using 50 :garlic:
 
 ### Shoes
 `/use :athletic_shoe:`: you run faster in the ajo fields.
@@ -51,4 +51,4 @@ You can craft this item using 4 :herb:.
 ### Cursed wand
 `/curse {user}`: curse your foe, he will regret it.
 
-You can craft this item using 10 :bone: and 4 :tooth:.
+You can craft this item using 10 :bone: and 4 :tooth:
